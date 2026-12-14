@@ -4,7 +4,7 @@
 
 Le dépôt est public. L’application publiée rend accessibles le code et les systèmes initiaux déjà présents dans le dépôt ; les modifications, profils et logos restent dans IndexedDB sur l’appareil. Aucun serveur de données, compte, télémétrie ou synchronisation n’est ajouté.
 
-URL prévue : https://mativ117.github.io/coachOS-dashboard/
+URL publiée : https://mativ117.github.io/coachOS-dashboard/
 
 Le workflow `.github/workflows/pages.yml` est **manuel uniquement** (`workflow_dispatch`) et limité à `main`. Une fusion seule ne publie rien. Il vérifie format, build, tests et audit, puis envoie uniquement `dist/` à GitHub Pages. Les sources historiques et fichiers de développement ne font pas partie de cet artefact.
 
@@ -13,7 +13,7 @@ Le workflow `.github/workflows/pages.yml` est **manuel uniquement** (`workflow_d
 1. Fusionner la PR validée et vérifier la CI de `main`.
 2. Settings → Pages → Source : GitHub Actions. Ne pas ajouter de domaine personnalisé.
 3. Actions → Publier CoachOS sur GitHub Pages → Run workflow → `main`.
-4. Vérifier l’URL HTTPS : huit systèmes, quatre lectures de Pin Down Iso, routes Éditeur/Présentation après rechargement, manifest et icônes sans 404.
+4. Vérifier l’URL HTTPS : dans la vue **Exemples** d’une bibliothèque neuve, huit systèmes initiaux, quatre lectures de Pin Down Iso, routes Éditeur/Présentation après rechargement, manifest et icônes sans 404.
 5. Attendre « Disponible hors ligne », couper le réseau, fermer/rouvrir et vérifier lecture, édition, autosave et PDF/PNG.
 6. Effectuer les essais Safari/iPhone réel du document PHASE_6_REVIEW.md avant de déclarer AC24 et la sortie V1 validés.
 
