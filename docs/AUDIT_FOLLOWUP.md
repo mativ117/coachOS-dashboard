@@ -18,7 +18,7 @@ Le premier lot validé porte sur le terrain/cadrage et la simplification de l’
 | B01 | Sélection limitée aux résultats filtrés | Corrigé : résultats filtrés et bibliothèque entière sont deux choix explicites |
 | B02 | Séparer catégorie tactique et format | À proposer |
 | B03 | Archivage/suppression de système | Suppression avec confirmation, nettoyage des références et annulation ajoutés ; archivage reste à proposer |
-| B04 | Recherche, tri et gros volumes | À proposer et mesurer sur appareil réel |
+| B04 | Recherche, tri et gros volumes | Recherche et filtres conservés pendant la session, tris Récents d’abord / Nom A → Z disponibles ; gros volumes restent à mesurer sur appareil réel |
 | D01 | Backup exportable à la taille maximale du stockage | À corriger dans le lot fiabilité : limites compact/JSON indenté incohérentes |
 | D02 | Conflits entre onglets | Protection par révision conservée ; récupération plus simple à proposer |
 | D03 | Formulaire de profil non enregistré | À proposer |
